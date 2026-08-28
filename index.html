@@ -1,0 +1,129 @@
+<!DOCTYPE html> <html lang="ko"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <meta name="description" content="깔끔하고 현대적인 테스트용 웹 페이지"> <title>Nova — Modern Landing Page</title> <style> * { margin: 0; padding: 0; box-sizing: border-box; } :root { --bg: #080b14; --card: rgba(255, 255, 255, 0.06); --border: rgba(255, 255, 255, 0.1); --text: #f5f7ff; --muted: #9ca3b8; --primary: #7c5cff; --secondary: #21d4fd; } html { scroll-behavior: smooth; } body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; background: radial-gradient(circle at 20% 20%, rgba(124, 92, 255, 0.18), transparent 30%), radial-gradient(circle at 80% 30%, rgba(33, 212, 253, 0.12), transparent 30%), var(--bg); color: var(--text); line-height: 1.6; min-height: 100vh; } a { color: inherit; text-decoration: none; } /* Navigation */ nav { position: fixed; top: 0; left: 0; width: 100%; z-index: 100; padding: 20px 6%; display: flex; justify-content: space-between; align-items: center; background: rgba(8, 11, 20, 0.65); backdrop-filter: blur(18px); border-bottom: 1px solid rgba(255, 255, 255, 0.06); } .logo { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.5px; } .logo span { color: var(--primary); } .nav-links { display: flex; gap: 30px; color: var(--muted); font-size: 0.95rem; } .nav-links a { transition: 0.25s; } .nav-links a:hover { color: white; } .nav-button { padding: 10px 18px; border-radius: 10px; background: white; color: #111; font-weight: 700; font-size: 0.9rem; } /* Hero */ .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 140px 20px 80px; } .hero-content { max-width: 850px; } .badge { display: inline-flex; padding: 7px 14px; border: 1px solid rgba(124, 92, 255, 0.35); background: rgba(124, 92, 255, 0.1); color: #b9abff; border-radius: 999px; font-size: 0.85rem; margin-bottom: 25px; } h1 { font-size: clamp(3rem, 8vw, 6.5rem); line-height: 1; letter-spacing: -5px; margin-bottom: 28px; } h1 .gradient { background: linear-gradient( 100deg, #9d86ff, #6ee7ff, #ffffff ); -webkit-background-clip: text; -webkit-text-fill-color: transparent; } .hero p { color: var(--muted); font-size: 1.15rem; max-width: 600px; margin: 0 auto 35px; } .buttons { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; } .btn { padding: 14px 24px; border-radius: 12px; font-weight: 700; transition: 0.25s; cursor: pointer; border: none; font-size: 0.95rem; } .btn-primary { background: linear-gradient(135deg, var(--primary), #5f8cff); color: white; box-shadow: 0 10px 35px rgba(124, 92, 255, 0.3); } .btn-secondary { border: 1px solid var(--border); background: var(--card); color: white; } .btn:hover { transform: translateY(-3px); } /* Features */ .section { padding: 110px 6%; max-width: 1200px; margin: auto; } .section-title { text-align: center; margin-bottom: 55px; } .section-title h2 { font-size: 2.5rem; margin-bottom: 12px; letter-spacing: -1.5px; } .section-title p { color: var(--muted); } .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; } .card { padding: 32px; border: 1px solid var(--border); background: var(--card); border-radius: 20px; transition: 0.3s; } .card:hover { transform: translateY(-7px); border-color: rgba(124, 92, 255, 0.45); background: rgba(255, 255, 255, 0.08); } .icon { width: 50px; height: 50px; display: grid; place-items: center; border-radius: 14px; background: linear-gradient( 135deg, rgba(124, 92, 255, 0.2), rgba(33, 212, 253, 0.15) ); font-size: 1.5rem; margin-bottom: 20px; } .card h3 { margin-bottom: 10px; font-size: 1.2rem; } .card p { color: var(--muted); font-size: 0.95rem; } /* Stats */ .stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); } .stat { padding: 35px 20px; text-align: center; border-right: 1px solid var(--border); } .stat:last-child { border-right: none; } .stat strong { display: block; font-size: 2.2rem; margin-bottom: 5px; } .stat span { color: var(--muted); font-size: 0.9rem; } /* CTA */ .cta { margin: 80px auto; max-width: 1000px; padding: 70px 30px; text-align: center; border: 1px solid var(--border); border-radius: 28px; background: radial-gradient( circle at center, rgba(124, 92, 255, 0.18), transparent 60% ), rgba(255, 255, 255, 0.04); } .cta h2 { font-size: 2.5rem; margin-bottom: 15px; } .cta p { color: var(--muted); margin-bottom: 30px; } /* Footer */ footer { text-align: center; padding: 35px 20px; color: #6f768c; border-top: 1px solid var(--border); font-size: 0.85rem; } /* Mobile */ @media (max-width: 800px) { .nav-links { display: none; } .cards { grid-template-columns: 1fr; } .stats { grid-template-columns: repeat(2, 1fr); } .stat:nth-child(2) { border-right: none; } .stat:nth-child(-n + 2) { border-bottom: 1px solid var(--border); } h1 { letter-spacing: -3px; } } @media (max-width: 500px) { .stats { grid-template-columns: 1fr; } .stat { border-right: none; border-bottom: 1px solid var(--border); } .stat:last-child { border-bottom: none; } } </style> </head> <body> <nav> <a href="#" class="logo">NO<span>VA</span></a>
+<div class="nav-links">
+  <a href="#features">Features</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<a href="#contact" class="nav-button">Get Started</a>
+
+</nav> <main>
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+
+    <div class="badge">
+      ✨ 새로운 경험을 시작하세요
+    </div>
+
+    <h1>
+      Build something<br>
+      <span class="gradient">beautiful.</span>
+    </h1>
+
+    <p>
+      아이디어를 현실로 만들어보세요.
+      빠르고 아름답고 직관적인 웹 경험을 위한
+      작은 시작입니다.
+    </p>
+
+    <div class="buttons">
+      <a href="#features" class="btn btn-primary">
+        시작하기 →
+      </a>
+
+      <a href="#about" class="btn btn-secondary">
+        더 알아보기
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Stats -->
+<section class="section" id="about">
+
+  <div class="stats">
+    <div class="stat">
+      <strong>99.9%</strong>
+      <span>Uptime</span>
+    </div>
+
+    <div class="stat">
+      <strong>24K+</strong>
+      <span>Users</span>
+    </div>
+
+    <div class="stat">
+      <strong>120+</strong>
+      <span>Projects</span>
+    </div>
+
+    <div class="stat">
+      <strong>4.9/5</strong>
+      <span>Rating</span>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- Features -->
+<section class="section" id="features">
+
+  <div class="section-title">
+    <h2>Everything you need.</h2>
+    <p>복잡한 것은 빼고 필요한 것만 담았습니다.</p>
+  </div>
+
+  <div class="cards">
+
+    <article class="card">
+      <div class="icon">⚡</div>
+      <h3>빠른 성능</h3>
+      <p>
+        불필요한 요소를 최소화하여
+        빠르고 쾌적한 사용자 경험을 제공합니다.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="icon">🎨</div>
+      <h3>아름다운 디자인</h3>
+      <p>
+        심플하면서도 세련된 디자인으로
+        누구나 편하게 사용할 수 있습니다.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="icon">📱</div>
+      <h3>반응형 레이아웃</h3>
+      <p>
+        PC, 태블릿, 모바일 등
+        어떤 화면에서도 자연스럽게 표시됩니다.
+      </p>
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta" id="contact">
+
+  <h2>Ready to create?</h2>
+
+  <p>
+    지금 바로 당신의 아이디어를 시작해보세요.
+  </p>
+
+  <button class="btn btn-primary" onclick="showMessage()">
+    Let's Go 🚀
+  </button>
+
+</section>
+
+</main> <footer> © 2026 NOVA. Made with HTML & CSS. </footer> <script> function showMessage() { alert("🚀 테스트 성공!\n버튼이 정상적으로 작동합니다."); } </script> </body> </html>
